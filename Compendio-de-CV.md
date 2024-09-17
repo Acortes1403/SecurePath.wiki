@@ -4,3 +4,7 @@
 ![AmhedCortes_CV_English](https://github.com/user-attachments/assets/eb120828-94d5-4e0d-8a78-411bbb08bc69)
 
 ![ElitAcosta_Resume](https://github.com/user-attachments/assets/605905a6-18d6-4e71-b17e-f5eec63dc36e)
+
+![AndreaGzzBurnes](https://github.com/user-attachments/assets/9f5f048c-9d05-44ed-b55f-f599b5b52810)
+
+
