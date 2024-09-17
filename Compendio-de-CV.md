@@ -1,1 +1,3 @@
-![Cv](https://github.com/Acortes1403/SecurePath/blob/dbe908f8ea09d863d396b75d2ba101ecc6e3b1fc/JulianRojas_CV_English.pdf)
+
+![1000381034](https://github.com/user-attachments/assets/808d3dce-6147-430d-8bb1-0750a415d994)
+
