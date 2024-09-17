@@ -16,5 +16,3 @@ Consultoría en Ciberseguridad
 Evaluación de seguridad, pruebas de penetración, y capacitación en ciberseguridad.
 Gobernanza y Cumplimiento en IT
 
-Desarrollo de políticas de IT Governance y cumplimiento de normativas de seguridad.
-SecurePath garantiza soluciones tecnológicas resilientes y seguras, protegiendo los datos y cumpliendo con los más altos estándares de seguridad y ética.
