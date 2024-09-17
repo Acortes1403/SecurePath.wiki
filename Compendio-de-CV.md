@@ -7,4 +7,6 @@
 
 ![AndreaGzzBurnes](https://github.com/user-attachments/assets/9f5f048c-9d05-44ed-b55f-f599b5b52810)
 
+![SaraItzelGV](https://github.com/user-attachments/assets/42cf168d-5311-4bf5-a98f-07bd5334f67d)
+
 
