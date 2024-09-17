@@ -1,0 +1,1 @@
+![Cv](https://github.com/Acortes1403/SecurePath/blob/dbe908f8ea09d863d396b75d2ba101ecc6e3b1fc/JulianRojas_CV_English.pdf)
